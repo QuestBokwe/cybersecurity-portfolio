@@ -11,7 +11,7 @@ All labs use a personal test tenant and fake users. No employer or client data i
 |01|[Joiner/Mover/Leaver lifecycle](labs/01-jml-lifecycle/)|Provisioning, group-based access, deprovisioning, audit trail|Complete|
 |02|[RBAC design](https://github.com/QuestBokwe/iam-portfolio/tree/main/labs/02-rbac-design)|Least privilege, role matrix, group-based assignment|Complete|
 |03|[Conditional Access and MFA](labs/03-conditional-access-mfa/)|MFA enforcement, legacy auth block, report-only testing|Complete|
-|04|OIDC SSO|App registration, ID token claims, failure analysis|Planned|
+|04|[OIDC SSO](labs/04-oidc-sso/)|App registration, ID token claims, failure analysis|Complete|
 |05|Access review|Recertification, review decisions, audit evidence|Planned|
 |06|SCIM provisioning|Attribute mapping, automated provisioning, failures|Planned|
 |07|AWS IAM least privilege|Scoping policies, Policy Simulator validation|Planned|
