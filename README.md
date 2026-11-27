@@ -12,7 +12,7 @@ All labs use a personal test tenant and fake users. No employer or client data i
 |02|[RBAC design](https://github.com/QuestBokwe/iam-portfolio/tree/main/labs/02-rbac-design)|Least privilege, role matrix, group-based assignment|Complete|
 |03|[Conditional Access and MFA](labs/03-conditional-access-mfa/)|MFA enforcement, legacy auth block, report-only testing|Complete|
 |04|[OIDC SSO](labs/04-oidc-sso/)|App registration, ID token claims, failure analysis|Complete|
-|05|Access review|Recertification, review decisions, audit evidence|Planned|
+|05|[Access review](labs/05-access-review/)|Recertification, review decisions, audit evidence|Complete|
 |06|SCIM provisioning|Attribute mapping, automated provisioning, failures|Planned|
 |07|AWS IAM least privilege|Scoping policies, Policy Simulator validation|Planned|
 
