@@ -6,7 +6,7 @@ Register an app in Entra ID, run an OpenID Connect sign-in, read the ID token cl
 
 ## Environment
 
-Same Entra ID test tenant as Labs 01–03 (P2 trial, so Conditional Access from Lab 03 is On), a browser, and https://jwt.ms. jwt.ms is Microsoft's own decoder and decodes in the browser ("it never leaves your browser"). No token was pasted into any third-party site, and every identifier in the screenshots is redacted. Completed: 2026-11-26
+Same Entra ID test tenant as Labs 01–03 (P2 trial, so Conditional Access from Lab 03 is On), a browser, and https://jwt.ms. jwt.ms is Microsoft's own decoder and decodes in the browser ("it never leaves your browser"). No token was pasted into any third-party site, and every identifier in the screenshots is redacted. Completed: 2026-11-28
 
 ## Setup
 
