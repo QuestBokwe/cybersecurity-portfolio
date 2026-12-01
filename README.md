@@ -13,7 +13,7 @@ All labs use personal test environments and fake users. No employer or client da
 |03|[Conditional Access and MFA](labs/03-conditional-access-mfa/)|MFA enforcement, legacy auth block, report-only testing|Complete|
 |04|[OIDC SSO](labs/04-oidc-sso/)|App registration, ID token claims, failure analysis|Complete|
 |05|[Access review](labs/05-access-review/)|Recertification, review decisions, audit evidence|Complete|
-|06|SCIM provisioning|Attribute mapping, automated provisioning, failures|Planned|
+|06|[SCIM provisioning](labs/06-scim-provisioning/)|Attribute mapping, automated provisioning, failures|Complete|
 |08|Active Directory and Group Policy|On-prem AD, OUs, role groups, password and lockout policy|Planned|
 
 ## Cloud security
